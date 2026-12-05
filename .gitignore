@@ -1,0 +1,7 @@
+.vs/
+*.o
+*.d
+*.map
+*.lss
+*.srec
+*.eep
