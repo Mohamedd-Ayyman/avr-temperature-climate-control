@@ -14,7 +14,7 @@
 
 ## Overview
 
-Final project of the Embedded Systems course (Faculty of Engineering, Cairo University, spring 2025), built in a team of four. The firmware is bare-metal C for the ATmega32, written in Microchip Studio, and the full circuit is simulated in Proteus.
+Built in 2025. The firmware is bare-metal C for the ATmega32, written in Microchip Studio, and the full circuit is simulated in Proteus.
 
 | Temperature | Heater | Air conditioner | Red LED (PC6) | Blue LED (PC7) |
 |---|---|---|---|---|
